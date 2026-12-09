@@ -3,7 +3,8 @@
 Six Lean files (2,248 lines) in `NeuralCollapse/`, with no `sorry`. Lean 4.30.0, Mathlib v4.30.0.
 Author: Henry H. Shen. Licence: MIT (see `LICENSE`).
 
-Paper: H. H. Shen, "Neural Collapse Optimality under Cross-Entropy Loss, Formalized in Lean 4" (preprint, 2026).
+Paper: H. H. Shen, "Neural Collapse Optimality under Cross-Entropy Loss, Formalized in Lean 4" (preprint, 2026), in
+`paper/Shen_Neural_Collapse_Lean.pdf`.
 
 Under the unconstrained features model (the last-layer features are free optimisation variables) every global minimizer of the
 cross-entropy loss shows neural collapse: NC1 (features of a class equal the class mean), NC2 (class means form a simplex equiangular
