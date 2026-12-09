@@ -1,0 +1,40 @@
+79c79
+< @NeuralCollapse.ce_eq_log_sum_sub : ∀ {ι : Type u_1} [inst : Fintype ι] [DecidableEq ι] (z : ι → ℝ) (k : ι),
+---
+> @NeuralCollapse.ce_eq_log_sum_sub : ∀ {ι : Type u_1} [inst : Fintype ι] (z : ι → ℝ) (k : ι),
+206,208c206,208
+< @NeuralCollapse.IsCollapsed.feasible : ∀ {ι : Type u_1} {κ : Type u_2} [inst : Fintype ι] [DecidableEq ι]
+<   [inst_2 : Fintype κ] {E : Type u_3} [inst_3 : NormedAddCommGroup E] [inst_4 : InnerProductSpace ℝ E] {EW EH : ℝ}
+<   {W : ι → E} {H : ι → κ → E},
+---
+> @NeuralCollapse.IsCollapsed.feasible : ∀ {ι : Type u_1} {κ : Type u_2} [inst : Fintype ι] [inst_1 : Fintype κ]
+>   {E : Type u_3} [inst_2 : NormedAddCommGroup E] [inst_3 : InnerProductSpace ℝ E] {EW EH : ℝ} {W : ι → E}
+>   {H : ι → κ → E},
+217,218c217
+<         0 ≤ EW →
+<           0 ≤ EH → ∀ (c : ℝ), (NeuralCollapse.risk W H fun x => c) = NeuralCollapse.minRisk (Fintype.card ι) EW EH
+---
+>         0 ≤ EW → ∀ (c : ℝ), (NeuralCollapse.risk W H fun x => c) = NeuralCollapse.minRisk (Fintype.card ι) EW EH
+220,222c219,220
+<   [DecidableEq ι] [Fintype κ] {E : Type u_3} [inst_3 : NormedAddCommGroup E] [inst_4 : InnerProductSpace ℝ E]
+<   {EW EH : ℝ} {W : ι → E} {H : ι → κ → E},
+<   NeuralCollapse.IsCollapsed EW EH W H → 0 < EW → 0 ≤ EH → ∀ (k : ι) (i : κ), H k i = √(EH / EW) • W k
+---
+>   {E : Type u_3} [inst_1 : NormedAddCommGroup E] [inst_2 : InnerProductSpace ℝ E] {EW EH : ℝ} {W : ι → E}
+>   {H : ι → κ → E}, NeuralCollapse.IsCollapsed EW EH W H → 0 < EW → 0 ≤ EH → ∀ (k : ι) (i : κ), H k i = √(EH / EW) • W k
+329,330c327,328
+< @NeuralCollapse.lsLoss_eq_card_mul_risk : ∀ {ι : Type u_1} [inst : Fintype ι] [DecidableEq ι] {E : Type u_2}
+<   [inst_2 : NormedAddCommGroup E] [inst_3 : InnerProductSpace ℝ E] (u v : ι → E),
+---
+> @NeuralCollapse.lsLoss_eq_card_mul_risk : ∀ {ι : Type u_1} [inst : Fintype ι] {E : Type u_2}
+>   [inst_1 : NormedAddCommGroup E] [inst_2 : InnerProductSpace ℝ E] (u v : ι → E),
+394,397c392,395
+< @NeuralCollapse.IsRegMinimizer.balance : ∀ {ι : Type u_1} {κ : Type u_2} [inst : Fintype ι] [DecidableEq ι]
+<   [inst_2 : Fintype κ] {E : Type u_3} [inst_3 : NormedAddCommGroup E] [inst_4 : InnerProductSpace ℝ E] {lW lH lb : ℝ}
+<   {W : ι → E} {H : ι → κ → E} {b : ι → ℝ},
+<   NeuralCollapse.IsRegMinimizer lW lH lb W H b → 0 < lW → 0 < lH → lW * ∑ k, ‖W k‖ ^ 2 = lH * ∑ k, ∑ i, ‖H k i‖ ^ 2
+---
+> @NeuralCollapse.IsRegMinimizer.balance : ∀ {ι : Type u_1} {κ : Type u_2} [inst : Fintype ι] [inst_1 : Fintype κ]
+>   {E : Type u_3} [inst_2 : NormedAddCommGroup E] [inst_3 : InnerProductSpace ℝ E] {lW lH lb : ℝ} {W : ι → E}
+>   {H : ι → κ → E} {b : ι → ℝ},
+>   NeuralCollapse.IsRegMinimizer lW lH lb W H b → lW * ∑ k, ‖W k‖ ^ 2 = lH * ∑ k, ∑ i, ‖H k i‖ ^ 2

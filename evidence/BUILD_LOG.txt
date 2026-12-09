@@ -1,0 +1,26 @@
+Standalone build of the released files: Lean leanprover/lean4:v4.30.0, Mathlib v4.30.0 (lake-manifest.json), 2026-12-09 22:47 UTC
+Files: CrossEntropy.lean LayerPeeled.lean LuSteinerberger.lean Main.lean Regularized.lean SimplexETF.lean   (2248 lines)
+
+$ lake exe cache get
+No files to download
+Already decompressed 8459 file(s)
+
+$ lake build
+✔ [8475/8482] Built NeuralCollapse.CrossEntropy (4.7s)
+✔ [8476/8482] Built NeuralCollapse.SimplexETF (5.2s)
+✔ [8477/8482] Built NeuralCollapse.LayerPeeled (7.3s)
+✔ [8478/8482] Built NeuralCollapse.LuSteinerberger (3.8s)
+✔ [8479/8482] Built NeuralCollapse.Regularized (11s)
+ℹ [8480/8482] Built NeuralCollapse.Main (4.1s)
+info: NeuralCollapse/Main.lean:320:0: 'NeuralCollapse.fang_he_long_su_theorem_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NeuralCollapse/Main.lean:321:0: 'NeuralCollapse.fang_he_long_su_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NeuralCollapse/Main.lean:322:0: 'NeuralCollapse.neural_collapse_nc1_nc2_nc3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NeuralCollapse/Main.lean:323:0: 'NeuralCollapse.lu_steinerberger_theorem_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NeuralCollapse/Main.lean:324:0: 'NeuralCollapse.zhu_et_al_theorem_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NeuralCollapse/Main.lean:325:0: 'NeuralCollapse.zhu_et_al_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NeuralCollapse/Main.lean:326:0: 'NeuralCollapse.zhu_et_al_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NeuralCollapse/Main.lean:327:0: 'NeuralCollapse.lu_steinerberger_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: NeuralCollapse/Main.lean:328:0: 'NeuralCollapse.exists_isSimplexETF_fin_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8481/8482] Built NeuralCollapse (3.2s)
+Build completed successfully (8482 jobs).
+lake build exit code: 0

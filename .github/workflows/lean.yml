@@ -1,0 +1,16 @@
+# NOTE: this workflow has not been run yet.
+# It checks out the repository and builds the library with lean-action,
+# which installs the toolchain from lean-toolchain and downloads the Mathlib cache.
+name: Lean build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1

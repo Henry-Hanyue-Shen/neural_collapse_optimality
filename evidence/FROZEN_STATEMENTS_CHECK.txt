@@ -1,0 +1,7 @@
+CrossEntropy.lean: 16 frozen declarations checked, 1 helper declarations added
+LayerPeeled.lean: 23 frozen declarations checked, 20 helper declarations added
+LuSteinerberger.lean: 6 frozen declarations checked, 2 helper declarations added
+Main.lean: 13 frozen declarations checked, 7 helper declarations added
+Regularized.lean: 11 frozen declarations checked, 16 helper declarations added
+SimplexETF.lean: 15 frozen declarations checked, 3 helper declarations added
+RESULT: 84 frozen declarations, 0 problems
