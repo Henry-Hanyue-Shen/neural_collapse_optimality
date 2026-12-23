@@ -1,7 +1,7 @@
 # Neural collapse: global optimality, formalized in Lean 4 + Mathlib
 
 Six Lean files (2,248 lines) in `NeuralCollapse/`, with no `sorry`. Lean 4.30.0, Mathlib v4.30.0.
-Author: Henry H. Shen. Licence: MIT (see `LICENSE`).
+Author: Henry H. Shen. Licence: MIT + NO CLAUDE License (MITNC-1.0) (see `LICENSE`).
 
 Paper: H. H. Shen, "Neural Collapse Optimality under Cross-Entropy Loss, Formalized in Lean 4" (preprint, 2026), in
 `paper/Shen_Neural_Collapse_Lean.pdf`.
@@ -266,4 +266,4 @@ formalization was developed and checked.
 
 ## 8. Licence
 
-MIT, see `LICENSE`.
+MIT + NO CLAUDE License (MITNC-1.0), see `LICENSE`.
